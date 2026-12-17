@@ -1,0 +1,171 @@
+{
+  "username": "fikralab1337",
+  "name": "FIKRA",
+  "role": "Cybersecurity & AI student who builds digital products",
+  "location": "Morocco",
+  "avatar": "profile/avatar.png",
+  "about": [
+    {
+      "msg": "building SkilliQ, FikraLab, SecretArea and ATLAS",
+      "date": "today"
+    },
+    {
+      "msg": "learning Cybersecurity and AI",
+      "date": "this week"
+    },
+    {
+      "msg": "leveling up architecture and interior design skills",
+      "date": "this month"
+    },
+    {
+      "msg": "launched ATLAS, a digital agency taking people online",
+      "date": "last month"
+    },
+    {
+      "msg": "online since Windows XP and Vista, hooked on tech",
+      "date": "2013"
+    },
+    {
+      "msg": "init: curious kid from Morocco who loves technology",
+      "date": "childhood"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Linux",
+      "icon": "siLinux"
+    },
+    {
+      "name": "Docker",
+      "icon": "siDocker"
+    },
+    {
+      "name": "VirtualBox",
+      "icon": "siVirtualbox"
+    },
+    {
+      "name": "Packet Tracer",
+      "line": "network"
+    },
+    {
+      "name": "3ds Max",
+      "svg": "profile/icons/3dsmax.svg"
+    },
+    {
+      "name": "Revit",
+      "icon": "siAutodeskrevit"
+    },
+    {
+      "name": "D5 Render",
+      "svg": "profile/icons/d5.svg"
+    },
+    {
+      "name": "V-Ray",
+      "svg": "profile/icons/vray.svg"
+    },
+    {
+      "name": "SketchUp",
+      "icon": "siSketchup"
+    },
+    {
+      "name": "Blender",
+      "icon": "siBlender"
+    },
+    {
+      "name": "Unreal",
+      "icon": "siUnrealengine"
+    },
+    {
+      "name": "Full Stack",
+      "line": "layers"
+    },
+    {
+      "name": "Android Studio",
+      "icon": "siAndroidstudio"
+    },
+    {
+      "name": "Cybersecurity",
+      "icon": "siKalilinux"
+    },
+    {
+      "name": "AI",
+      "line": "chip"
+    },
+    {
+      "name": "Vercel",
+      "icon": "siVercel"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SkilliQ",
+      "url": "https://skilliq-1337.vercel.app",
+      "desc": "Distraction-free learning platform powered by the YouTube API. No ads, just courses, focus and certificates.",
+      "lang": "Web platform",
+      "tags": [
+        "education",
+        "no-ads",
+        "cross-platform"
+      ]
+    },
+    {
+      "name": "FikraLab",
+      "url": "https://fikralab.vercel.app",
+      "desc": "Simple micro tools hub: resume, invoice, quote, QR code, PDF and image tools. Keeps growing.",
+      "lang": "Web platform",
+      "tags": [
+        "micro-tools",
+        "pdf",
+        "cross-platform"
+      ]
+    },
+    {
+      "name": "SecretArea",
+      "url": "https://secretarea.vercel.app",
+      "desc": "Everything the internet offers in one place: game repacks, tools and more.",
+      "lang": "Web platform",
+      "tags": [
+        "games",
+        "tools",
+        "desktop"
+      ]
+    },
+    {
+      "name": "ATLAS",
+      "url": "https://www.atlas1337vcard.site",
+      "desc": "Digital agency that takes people from offline to online: websites, media buying and more.",
+      "lang": "Agency",
+      "tags": [
+        "agency",
+        "websites",
+        "media-buying"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "ATLAS vCard",
+      "sub": "atlas1337vcard.site",
+      "url": "https://www.atlas1337vcard.site",
+      "line": "globe"
+    },
+    {
+      "label": "GitHub",
+      "sub": "fikralab1337",
+      "url": "https://github.com/fikralab1337",
+      "icon": "siGithub"
+    },
+    {
+      "label": "SkilliQ",
+      "sub": "skilliq-1337.vercel.app",
+      "url": "https://skilliq-1337.vercel.app",
+      "line": "layers"
+    },
+    {
+      "label": "FikraLab",
+      "sub": "fikralab.vercel.app",
+      "url": "https://fikralab.vercel.app",
+      "line": "chip"
+    }
+  ]
+}
